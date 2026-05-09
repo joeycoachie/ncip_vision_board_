@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NCIP Vision Board | The Architect's Ascension</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f4f4f5;
+            color: #111827;
+            font-family: 'Inter', 'Noto Sans SC', sans-serif;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .board-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .header h1 {
+            font-size: 3rem;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            color: #111827;
+        }
+
+        .columns {
+            column-count: 1;
+            column-gap: 24px;
+        }
+        @media (min-width: 768px) { .columns { column-count: 2; } }
+        @media (min-width: 1024px) { .columns { column-count: 3; } }
+
+        .pin-card {
+            background: #ffffff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            margin-bottom: 24px;
+            break-inside: avoid;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .pin-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+        }
+
+        .pin-img {
+            width: 100%;
+            display: block;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .timeline-tag {
+            display: inline-block;
+            background: #10B981; 
+            color: white;
+            padding: 4px 12px;
+            font-weight: 800;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .ascension-tag {
+            display: inline-block;
+            background: #111827; 
+            color: white;
+            padding: 4px 12px;
+            font-weight: 800;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-bottom: 12px;
+            margin-left: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .title-en {
+            font-size: 1.25rem;
+            font-weight: 800;
+            margin-bottom: 4px;
+            color: #111827;
+        }
+
+        .title-cn {
+            font-size: 1.25rem;
+            font-weight: 900;
+            margin-bottom: 12px;
+            color: #374151;
+        }
+
+        .desc {
+            font-size: 0.95rem;
+            line-height: 1.5;
+            color: #4b5563;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        
+        .desc-cn {
+            font-size: 0.9rem;
+            line-height: 1.5;
+            color: #6b7280;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="board-container">
+        <div class="header">
+            <h1>My Bayanihan Vision</h1>
+            <p class="text-xl text-gray-500 font-bold">我的愿景与团队精神</p>
+        </div>
+
+        <div class="columns">
+            
+            <div class="pin-card">
+                <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=600&q=80" alt="Pilates Studio" class="pin-img" style="height: 250px;">
+                <div class="card-content">
+                    <div class="timeline-tag">Pre-2025</div>
+                    <div class="title-en">The Time Trap</div>
+                    <div class="title-cn">时间的陷阱</div>
+                    <div class="desc">Teaching Pilates. Trading my hours for money. I had skills, but zero freedom.</div>
+                    <div class="desc-cn">教授普拉提，用时间换取金钱。我有技能，但完全没有自由。</div>
+                </div>
+            </div>
+
+            <div class="pin-card">
+                <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=600&q=80" alt="Making Shakes" class="pin-img" style="height: 350px;">
+                <div class="card-content">
+                    <div class="timeline-tag">2025</div>
+                    <div class="title-en">The Raw Hustle</div>
+                    <div class="title-cn">艰苦奋斗</div>
+                    <div class="desc">Started Herbalife. Making shakes until my hands bled. Working hard, but alone.</div>
+                    <div class="desc-cn">加入康宝莱。疯狂制作奶昔直到双手流血。我很努力，但我是一个人在战斗。</div>
+                </div>
+            </div>
+
+            <div class="pin-card">
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80" alt="Team Building" class="pin-img" style="height: 220px;">
+                <div class="card-content">
+                    <div class="timeline-tag">7-Day Sprint</div>
+                    <div class="ascension-tag">50% Margin</div>
+                    <div class="title-en">The Vercel Integration</div>
+                    <div class="title-cn">Vercel 系统整合</div>
+                    <div class="desc">Executing the KL City Centre DMO. Locking in the 50% Supervisor tier and launching our digital tracking ledger.</div>
+                    <div class="desc-cn">执行吉隆坡DMO冲刺。锁定50%主管级别，并启动我们的数字追踪系统。</div>
+                </div>
+            </div>
+
+            <div class="pin-card">
+                <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=600&q=80" alt="Studio Architecture" class="pin-img" style="height: 300px;">
+                <div class="card-content">
+                    <div class="timeline-tag">May 2027</div>
+                    <div class="ascension-tag">GET / Millionaire Team</div>
+                    <div class="title-en">Bayanihan Duplication</div>
+                    <div class="title-cn">系统复制</div>
+                    <div class="desc">Operators running their own suites using my infrastructure. The machine works so the people don't have to.</div>
+                    <div class="desc-cn">团队成员使用我的基础设施独立运营。系统在运转，所以人们不必成为机器。</div>
+                </div>
+            </div>
+
+            <div class="pin-card">
+                <img src="https://images.unsplash.com/photo-1507398941214-572c25f4b1dc?auto=format&fit=crop&w=600&q=80" alt="Global Stage" class="pin-img" style="height: 250px;">
+                <div class="card-content">
+                    <div class="timeline-tag">May 2029-2031</div>
+                    <div class="ascension-tag">President's Team</div>
+                    <div class="title-en">The Global Stage</div>
+                    <div class="title-cn">全球舞台</div>
+                    <div class="desc">Representing 100+ financially free leaders. We built an empire of sovereignty.</div>
+                    <div class="desc-cn">代表100多位财务自由的领导者。我们建立了一个主权帝国。</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
